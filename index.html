@@ -1,15 +1,43 @@
 <!DOCTYPE html>
 <html lang="it">
   <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://api.github.com http://127.0.0.1:* http://localhost:*; object-src 'none'; base-uri 'self';">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; frame-src 'self' https://accounts.google.com; connect-src 'self' https: https://api.github.com https://www.googleapis.com https://accounts.google.com https://oauth2.googleapis.com https://api.microlink.io https://noembed.com https://dashscope-intl.aliyuncs.com https://dashscope-us.aliyuncs.com https://dashscope.aliyuncs.com https://eu-central-1.maas.qwencloudapi.com https://*.supabase.co wss://*.supabase.co http://127.0.0.1:* http://localhost:*; object-src 'none'; base-uri 'self';">
     <meta name="referrer" content="no-referrer">
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <title>brain — Knowledge Base</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
-    <script type="module" crossorigin src="./assets/index-DuDy-swu.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CbmfnR82.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Cpath d='M32 14L48 23V41L32 50L16 41V23L32 14Z' stroke='%23FFFFFF' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23FFFFFF'/%3E%3C/svg%3E" />
+    <script>
+      (function(l) {
+        if (l.search && l.search.startsWith('?/')) {
+          var query = l.search.slice(2);
+          var parts = query.split('&');
+          var route = decodeURIComponent(parts[0] || '').replace(/^\/+|\/+$/g, '');
+          var restSearch = parts.slice(1).map(function(s) {
+            return s.replace(/~and~/g, '&');
+          }).join('&');
+          var basePath = l.pathname.replace(/\/+$/, '');
+          var newUrl = basePath + '/';
+          if (route === 'calendario' || route.indexOf('calendario/') === 0) {
+            newUrl = basePath + '/#/calendario' + (restSearch ? '?' + restSearch : '');
+          } else if (route === 'ai' || route.indexOf('ai/') === 0) {
+            newUrl = basePath + '/#/' + route;
+          } else if (route && route !== 'index.html') {
+            var pageCode = route.indexOf('pagina/') === 0 ? route.slice(7) : route;
+            newUrl = basePath + '/?p=' + encodeURIComponent(pageCode) + (restSearch ? '&' + restSearch : '') + l.hash;
+          } else {
+            newUrl = basePath + '/' + (restSearch ? '?' + restSearch : '') + l.hash;
+          }
+          window.history.replaceState(null, null, newUrl);
+        }
+      })(window.location);
+    </script>
+    <script type="module" crossorigin src="./assets/index-ZKmUICdT.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-KQ7SUrTw.css">
   </head>
   <body>
     <div id="root"></div>
