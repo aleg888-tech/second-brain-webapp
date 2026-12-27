@@ -1,4 +1,4 @@
-import{S as Te,g as We,a as $e,bx as Pe,s as Me,r as f,a9 as Be,by as ue,a6 as Fe,j as t,av as he,ax as Re,ay as Oe,R as ze,n as Ve,k as Ue,m as He,e as Ye,aB as Ke,h as me,bz as q,bA as Ge,bB as qe,C as Ze,bC as Je}from"./index-BN6Kxtw6.js";const $="_dashboards/Vita privata/_index.md",X="_dashboards/Lavoro/_index.md",Qe=`---
+import{S as Te,g as We,a as $e,bx as Pe,s as Me,r as f,a9 as Be,by as ue,a6 as Fe,j as t,av as he,ax as Re,ay as Oe,R as ze,n as Ve,k as Ue,m as He,e as Ye,aB as Ke,h as me,bz as q,bA as Ge,bB as qe,C as Ze,bC as Je}from"./index-CLH3UQW8.js";const $="_dashboards/Vita privata/_index.md",X="_dashboards/Lavoro/_index.md",Qe=`---
 id: p_dash_vita_privata
 titolo: Vita privata
 ---
