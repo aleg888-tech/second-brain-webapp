@@ -1,4 +1,4 @@
-import{S as mt,g as ze,a as Ve,bz as He,bA as ht,bB as pt,bC as gt,s as ft,r as u,a9 as yt,bD as Ie,aa as Ke,bE as _t,bF as bt,a6 as Pe,j as t,av as We,ax as wt,ay as kt,R as vt,n as xt,k as Dt,m as jt,aB as Ct,e as St,aC as Nt,h as Ee,bG as me,bH as At,C as Mt,bI as It}from"./index-CcgOTsS2.js";const O="_dashboards/Vita privata/_index.md",pe="_dashboards/Lavoro/_index.md",ge="_dashboards/Standard e Identita/_index.md",fe="_dashboards/Obiettivi/_index.md",Pt=`---
+import{S as mt,g as ze,a as Ve,bz as He,bA as ht,bB as pt,bC as gt,s as ft,r as u,a9 as yt,bD as Ie,aa as Ke,bE as _t,bF as bt,a6 as Pe,j as t,av as We,ax as wt,ay as kt,R as vt,n as xt,k as Dt,m as jt,aB as Ct,e as St,aC as Nt,h as Ee,bG as me,bH as At,C as Mt,bI as It}from"./index-mcEhYbV4.js";const O="_dashboards/Vita privata/_index.md",pe="_dashboards/Lavoro/_index.md",ge="_dashboards/Standard e Identita/_index.md",fe="_dashboards/Obiettivi/_index.md",Pt=`---
 id: p_dash_vita_privata
 titolo: Vita privata
 ---
